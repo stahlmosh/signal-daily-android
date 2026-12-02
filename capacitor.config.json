@@ -1,0 +1,11 @@
+{
+  "appId": "app.signaldaily.news",
+  "appName": "Signal Daily",
+  "webDir": "www",
+  "backgroundColor": "#2338a8",
+  "server": { "androidScheme": "http", "cleartext": true },
+  "android": { "allowMixedContent": true, "adjustMarginsForEdgeToEdge": "auto" },
+  "plugins": {
+    "LocalNotifications": { "iconColor": "#2338a8" }
+  }
+}
