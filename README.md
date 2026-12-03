@@ -29,3 +29,6 @@ The app opens on **More**. Type your server address, press **Save and connect**,
 - Debug APKs are fine for your own phone. For the Play Store you would need a signed release build and your own app id in `capacitor.config.json`.
 - After changing the web files in `web/`, run `npm run sync` (or push again) to rebuild.
 - Android may delay reminders on aggressive battery-saver settings. Exempt Signal Daily from battery optimisation if they arrive late.
+
+## Phone push alerts (optional)
+See EXTRAS.md in the server project, section 3. It adds `google-services.json` to `android/app/` in this repo and a Firebase key to the server.

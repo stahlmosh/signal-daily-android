@@ -6,6 +6,7 @@
   "server": { "androidScheme": "http", "cleartext": true },
   "android": { "allowMixedContent": true, "adjustMarginsForEdgeToEdge": "auto" },
   "plugins": {
-    "LocalNotifications": { "iconColor": "#2338a8" }
+    "LocalNotifications": { "iconColor": "#2338a8" },
+    "PushNotifications": { "presentationOptions": ["alert", "sound"] }
   }
 }
